@@ -222,7 +222,7 @@ function renderPubs() {
         <p class="autores">${esc(p.autores)}</p>
         <p class="revista">${esc(p.revista)}</p>
         ${p.resumen ? `<details><summary>${tr("Ver resumen")}</summary><p>${cursiva(p.resumen)}</p></details>` : ""}
-        ${p.doi ? `<div class="acciones"><a href="https://doi.org/${esc(p.doi)}" target="_blank" rel="noopener">${tr("Leer el artículo ↗")}</a><span>DOI: ${esc(p.doi)}</span></div>` : ""}
+        ${p.doi || p.nota ? `<div class="acciones">${p.doi ? `<a href="https://doi.org/${esc(p.doi)}" target="_blank" rel="noopener">${tr("Leer el artículo ↗")}</a>` : ""}${p.nota ? `<a href="${esc(p.nota)}" target="_blank" rel="noopener">${tr("Nota de divulgación del IER ↗")}</a>` : ""}${p.doi ? `<span>DOI: ${esc(p.doi)}</span>` : ""}</div>` : ""}
       </div>
     </li>`).join("");
   $("#pub-vacio").hidden = lista.length > 0;

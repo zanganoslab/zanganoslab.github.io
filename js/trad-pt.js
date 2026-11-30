@@ -1289,5 +1289,53 @@ TRAD.pt = {
   "Los viáticos de un/a estudiante o pasante durante un mes (¡y recibe una miel de regalo!).":
     "As despesas de um(a) estudante ou estagiário(a) durante um mês (e você ganha um mel de presente!).",
   "Montos en pesos argentinos. Cada tres meses compartimos un boletín con los avances en esta página y en <a href=\"https://www.instagram.com/zanganoslab.ier/\" target=\"_blank\" rel=\"noopener\">Instagram</a>.":
-    "Valores em pesos argentinos. A cada três meses compartilhamos um boletim com os avanços nesta página e no <a href=\"https://www.instagram.com/zanganoslab.ier/\" target=\"_blank\" rel=\"noopener\">Instagram</a>."
+    "Valores em pesos argentinos. A cada três meses compartilhamos um boletim com os avanços nesta página e no <a href=\"https://www.instagram.com/zanganoslab.ier/\" target=\"_blank\" rel=\"noopener\">Instagram</a>.",
+  "Nota de divulgación del IER ↗":
+    "Nota de divulgação do IER ↗",
+  "Nota de divulgación del IER (en inglés)":
+    "Nota de divulgação do IER (em inglês)",
+  "Información del curso en el sitio del IER":
+    "Informações do curso no site do IER",
+  "Leer la nota en el sitio del IER":
+    "Ler a nota no site do IER",
+  "Ver el proyecto en el sitio del IER (en inglés)":
+    "Ver o projeto no site do IER (em inglês)",
+  "Leer la nota sobre INNOVAR 2022":
+    "Ler a nota sobre o INNOVAR 2022",
+  "Ver la edición n.º 137 de Espacio Apícola":
+    "Ver a edição nº 137 da Espacio Apícola",
+  "¿Es el magnetismo la clave del apareamiento en las abejas?":
+    "O magnetismo é a chave do acasalamento das abelhas?",
+  "Harold Pulido-Guarín realizó un estudio piloto midiendo el campo magnético terrestre en áreas de congregación de zánganos de Yerba Buena.":
+    "Harold Pulido-Guarín realizou um estudo piloto medindo o campo magnético terrestre em áreas de congregação de zangões de Yerba Buena.",
+  "Harold Pulido-Guarín, entonces estudiante de último año de Biología Aplicada en la Universidad Militar Nueva Granada (Colombia), realizó una estancia en el IER para trabajar con Alberto Galindo-Cardona, Carolina Monmany-Garzia y Martín Geria.":
+    "Harold Pulido-Guarín, então estudante do último ano de Biologia Aplicada na Universidad Militar Nueva Granada (Colômbia), fez um estágio no IER para trabalhar com Alberto Galindo-Cardona, Carolina Monmany-Garzia e Martín Geria.",
+  "El objetivo de su estudio piloto fue describir la posible relación entre las áreas de congregación de zánganos (ACZ), que se mantienen en el mismo lugar año tras año, y el campo magnético terrestre, considerando su variación según la hora y el lugar.":
+    "O objetivo do estudo piloto foi descrever a possível relação entre as áreas de congregação de zangões (ACZ), que se mantêm no mesmo lugar ano após ano, e o campo magnético terrestre, considerando sua variação conforme a hora e o lugar.",
+  "Midió el campo magnético en tres ACZ y en tres sitios que no lo son, en Yerba Buena (Tucumán), con dos aplicaciones móviles (Crowdmag y Phyphox) y un magnetómetro comercial, por la mañana y por la tarde, y a dos alturas: 10 cm y 1,5 m sobre el suelo.":
+    "Mediu o campo magnético em três ACZ e em três locais que não são ACZ, em Yerba Buena (Tucumán), com dois aplicativos móveis (Crowdmag e Phyphox) e um magnetômetro comercial, de manhã e à tarde, e em duas alturas: 10 cm e 1,5 m acima do solo.",
+  "Estos datos fueron el punto de partida de nuestra línea de magnetorrecepción, que Harold continúa hoy como parte de su beca doctoral.":
+    "Esses dados foram o ponto de partida da nossa linha de magnetorrecepção, que Harold continua hoje como parte de sua bolsa de doutorado.",
+  "Nuevo proyecto: efectos de la varroa en los zánganos de las áreas de congregación":
+    "Novo projeto: efeitos da varroa nos zangões das áreas de congregação",
+  "Con financiamiento del FONCyT estudiamos cómo el ácaro Varroa destructor afecta a los zánganos en las ACZ y su éxito reproductivo.":
+    "Com financiamento do FONCyT estudamos como o ácaro Varroa destructor afeta os zangões nas ACZ e seu sucesso reprodutivo.",
+  "Iniciamos un proyecto financiado por el Fondo para la Investigación Científica y Tecnológica (FONCyT) para estudiar la interacción entre los zánganos de Apis mellifera y el ácaro Varroa destructor en las áreas de congregación de zánganos (ACZ).":
+    "Iniciamos um projeto financiado pelo Fundo para a Pesquisa Científica e Tecnológica (FONCyT) para estudar a interação entre os zangões de Apis mellifera e o ácaro Varroa destructor nas áreas de congregação de zangões (ACZ).",
+  "Habitualmente, el monitoreo sanitario se hace en las colonias y no incluye a los zánganos, que se reúnen en gran número en las ACZ. Evaluar estas áreas como sitios permanentes de monitoreo de la salud de las abejas es un enfoque novedoso, todavía no explorado en la región.":
+    "Normalmente, o monitoramento sanitário é feito nas colônias e não inclui os zangões, que se reúnem em grande número nas ACZ. Avaliar essas áreas como locais permanentes de monitoramento da saúde das abelhas é uma abordagem inovadora, ainda não explorada na região.",
+  "En dos ecorregiones de Argentina relevaremos el paisaje y la topografía de las ACZ con imágenes satelitales y los relacionaremos con los niveles de infestación. También evaluaremos la capacidad de vuelo de los zánganos parasitados, la preferencia de las reinas por zánganos sanos o parasitados y los cambios en las señales químicas que emiten.":
+    "Em duas ecorregiões da Argentina vamos levantar a paisagem e a topografia das ACZ com imagens de satélite e relacioná-las com os níveis de infestação. Também vamos avaliar a capacidade de voo dos zangões parasitados, a preferência das rainhas por zangões sadios ou parasitados e as mudanças nos sinais químicos que eles emitem.",
+  "Esperamos que los resultados se traduzcan en recomendaciones para apicultores y criadores de reinas, y contribuyan al manejo sanitario y reproductivo de las colmenas.":
+    "Esperamos que os resultados se traduzam em recomendações para apicultores e criadores de rainhas e contribuam para o manejo sanitário e reprodutivo das colmeias.",
+  "Zánganos Lab en la revista Espacio Apícola":
+    "Zánganos Lab na revista Espacio Apícola",
+  "La revista difundió nuestro trabajo en áreas de congregación de zánganos y nuestra participación en INNOVAR 2022, en Tecnópolis.":
+    "A revista divulgou nosso trabalho em áreas de congregação de zangões e nossa participação no INNOVAR 2022, em Tecnópolis.",
+  "La revista Espacio Apícola publicó en su edición n.º 137 (septiembre a noviembre de 2022) el artículo «Variabilidad genética: estudios de áreas de congregación de zánganos», de Alberto Galindo-Cardona.":
+    "A revista Espacio Apícola publicou em sua edição nº 137 (setembro a novembro de 2022) o artigo «Variabilidade genética: estudos de áreas de congregação de zangões», de Alberto Galindo-Cardona.",
+  "Además, el 18 de octubre de 2022 difundió nuestra participación en el concurso INNOVAR 2022, organizado por el Ministerio de Ciencia, Tecnología e Innovación de la Nación. Del 20 al 22 de octubre presentamos en Tecnópolis un sistema de monitoreo de la salud de las abejas basado en relevamientos epidemiológicos y genéticos en áreas de congregación de zánganos (ACZ).":
+    "Além disso, em 18 de outubro de 2022 divulgou nossa participação no concurso INNOVAR 2022, organizado pelo Ministério de Ciência, Tecnologia e Inovação da Argentina. De 20 a 22 de outubro apresentamos em Tecnópolis um sistema de monitoramento da saúde das abelhas baseado em levantamentos epidemiológicos e genéticos em áreas de congregação de zangões (ACZ).",
+  "Estas técnicas son una herramienta más para mejorar la producción y la selección de abejas reinas fecundadas.":
+    "Essas técnicas são mais uma ferramenta para melhorar a produção e a seleção de abelhas rainhas fecundadas."
 };

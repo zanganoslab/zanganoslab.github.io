@@ -308,6 +308,7 @@ const PUBLICACIONES = [
     autores: "Ayup M., Gartner P., Agosto-Rivera J., Marendy P., De Souza P., Galindo-Cardona A.",
     revista: "Insects",
     doi: "10.3390/insects12060566",
+    nota: "https://ier.conicet.gov.ar/zanganos/",
     resumen: `Males in Hymenopteran societies are understudied in many aspects and it is assumed that they only have a reproductive function. We studied the time budget of male honey bees, drones, using multiple methods. Changes in the activities of animals provide important information on biological clocks and their health. Yet, in nature, these changes are subtle and often unobservable without the development and use of modern technology. During the spring and summer mating season, drones emerge from the hive, perform orientation flights, and search for drone congregation areas for mating. This search may lead drones to return to their colony, drift to other colonies (vectoring diseases and parasites), or simply get lost to predation. In a low percentage of cases, the search is successful, and drones mate and die. Our objective was to describe the activity of Apis mellifera drones during the mating season in Northwestern Argentina using three methods: direct observation, video recording, and radio frequency identification (RFID). The use of RFID tagging allows the tracking of a bee for 24 h but does not reveal the detailed activity of drones. We quantified the average number of drones' departure and arrival flights and the time outside the hive. All three methods confirmed that drones were mostly active in the afternoon. We found no differences in results between those obtained by direct observation and by video recording. RFID technology enabled us to discover previously unknown drone behavior such as activity at dawn and during the morning. We also discovered that drones may stay inside the hive for many days, even after initiation of search flights (up to four days). Likewise, we observed drones to leave the hive for several days to return later (up to three days). The three methods were complementary and should be considered for the study of bee drone activity, which may be associated with the diverse factors influencing hive health.`
   },
   {
@@ -324,6 +325,7 @@ const PUBLICACIONES = [
     autores: "Galindo-Cardona A., Scannapieco A., Russo R., Escalante K., Geria M., Lepori N., Ayup M., Muntaabski I., Liendo M., Landi L., Giray T., Monmany-Garzia A.C.",
     revista: "Frontiers in Ecology and Evolution",
     doi: "10.3389/fevo.2020.590345",
+    nota: "https://ier.conicet.gov.ar/varroa-destructor-parasitism-and-genetic-variability-at-honey-bee-apis-mellifera-drone-congregation-areas-and-their-associations-with-environmental-variables-in-argentina/",
     resumen: `Varroa destructor is a serious ectoparasite of the western honey bee, Apis mellifera, which negatively impacts on colonies health and survival worldwide. Drone-mediated movement and the presence of the mite in Drone Congregation Areas (DCA) may play a relevant role in Varroa dispersal. The objectives of this study were to characterize mite infestation levels and genetic diversity in DCAs and surrounding apiaries and to explore putative environmental variables associated to Varroa infestation in two eco-climatic regions of Argentina (temperate, and subtropical). Phoretic mite proportions in DCAs and apiaries were estimated during spring. Landscape, topographic, and climate variables were described using satellite image classifications and data from public databases. The genetic composition of drones at the DCAs and workers from the surrounding apiaries was assessed using mitochondrial markers. In total, eleven DCAs were identified in both regions during 2017 and 2018. The mean proportion of Varroa was ca. 3 in 1,000 (0.0028 ± 0.0046) at the apiaries, and ca. 2 in 100 (0.0168 ± 0.0227) at the DCAs. No statistical differences were observed between apiaries and DCAs or between ecoregions, but the proportion of infested males at the DCAs was positively correlated to the distance to the apiary and a trend was observed toward higher mite loads in DCAs. Landscape and topography were not determinant for Varroa infestation at the DCAs but relative humidity and precipitation in the previous week of sampling, positively influenced infestation. More haplotypic diversity was detected in the DCAs compared to the surrounding apiaries, particularly in the subtropical region. While in this region high prevalence of Africanized (A1, A4) mitochondrial lineages was detected, European lineages (C1, C2j) were mostly found in apiaries and DCA in the temperate region. Our results provide valuable information on the dynamics of Varroa parasitism in apiaries and DCAs, and highlight the role of drones in mite dispersion and genetic variability of new colonies. The study of DCAs emerges as a tool for investigating not only honey bee reproduction and conservation, but also the impact of the environment on bee epidemiology.`
   },
   {
@@ -445,7 +447,10 @@ const NOTICIAS = [
       "Comparamos dos aplicaciones móviles (Crowdmag y Phyphox) y un magnetómetro de bajo costo en tres ACZ de Argentina. Los tres métodos detectaron variaciones del campo magnético, pero el magnetómetro de bajo costo ofreció las lecturas más consistentes, lo que lo convierte en una herramienta accesible y confiable para estudios apícolas.",
       "Este trabajo forma parte de la beca doctoral de Harold Pulido-Guarín y sienta las bases para estudiar el posible papel del campo magnético en la formación de las ACZ y en la orientación de los zánganos durante los vuelos de apareamiento."
     ],
-    enlaces: [{ texto: "Leer el artículo (DOI: 10.1093/ee/nvag056)", url: "https://doi.org/10.1093/ee/nvag056" }],
+    enlaces: [
+      { texto: "Leer el artículo (DOI: 10.1093/ee/nvag056)", url: "https://doi.org/10.1093/ee/nvag056" },
+      { texto: "Nota de divulgación del IER (en inglés)", url: "https://ier.conicet.gov.ar/measuring-the-invisible-map-ier-researchers-validate-tools-to-study-magnetism-and-honey-bees/" }
+    ],
     instagram: "https://www.instagram.com/p/DcPGst6jYY9/"
   },
   {
@@ -513,6 +518,7 @@ const NOTICIAS = [
       "Gracias a todos los que se siguen sumando a aprender y compartir esta pasión por las abejas y la ciencia. ¡Seguimos avanzando!"
     ],
     fotos: galeria("curso-apicultura-2026", 3),
+    enlaces: [{ texto: "Información del curso en el sitio del IER", url: "https://ier.conicet.gov.ar/el-fascinante-mundo-de-las-abejas-de-la-biologia-al-apiario-una-experiencia-teorico-practica/" }],
     instagram: "https://www.instagram.com/p/DbRTb8BCTia/"
   },
   {
@@ -539,6 +545,50 @@ const NOTICIAS = [
       "El curso duró seis días, con sesiones teóricas y prácticas intensivas organizadas en tres ejes: la detección y cuantificación de patógenos mediante PCR y PCR múltiplex; el análisis de viromas y microbioma intestinal de abejas mediante secuenciación masiva; y el uso de herramientas de transcriptómica para comprender la respuesta génica de las abejas frente a distintos patógenos."
     ],
     fotos: galeria("curso-uruguay-2026", 2),
+    instagram: ""
+  },
+  {
+    id: "magnetismo-piloto-2024",
+    fecha: "2024-02-28",
+    titulo: "¿Es el magnetismo la clave del apareamiento en las abejas?",
+    resumen: "Harold Pulido-Guarín realizó un estudio piloto midiendo el campo magnético terrestre en áreas de congregación de zánganos de Yerba Buena.",
+    cuerpo: [
+      "Harold Pulido-Guarín, entonces estudiante de último año de Biología Aplicada en la Universidad Militar Nueva Granada (Colombia), realizó una estancia en el IER para trabajar con Alberto Galindo-Cardona, Carolina Monmany-Garzia y Martín Geria.",
+      "El objetivo de su estudio piloto fue describir la posible relación entre las áreas de congregación de zánganos (ACZ), que se mantienen en el mismo lugar año tras año, y el campo magnético terrestre, considerando su variación según la hora y el lugar.",
+      "Midió el campo magnético en tres ACZ y en tres sitios que no lo son, en Yerba Buena (Tucumán), con dos aplicaciones móviles (Crowdmag y Phyphox) y un magnetómetro comercial, por la mañana y por la tarde, y a dos alturas: 10 cm y 1,5 m sobre el suelo.",
+      "Estos datos fueron el punto de partida de nuestra línea de magnetorrecepción, que Harold continúa hoy como parte de su beca doctoral."
+    ],
+    enlaces: [{ texto: "Leer la nota en el sitio del IER", url: "https://ier.conicet.gov.ar/magnetismo-la-clave-del-apareamiento-en-abejas/" }],
+    instagram: ""
+  },
+  {
+    id: "proyecto-varroa-foncyt-2023",
+    fecha: "2023-03-15",
+    titulo: "Nuevo proyecto: efectos de la varroa en los zánganos de las áreas de congregación",
+    resumen: "Con financiamiento del FONCyT estudiamos cómo el ácaro Varroa destructor afecta a los zánganos en las ACZ y su éxito reproductivo.",
+    cuerpo: [
+      "Iniciamos un proyecto financiado por el Fondo para la Investigación Científica y Tecnológica (FONCyT) para estudiar la interacción entre los zánganos de Apis mellifera y el ácaro Varroa destructor en las áreas de congregación de zánganos (ACZ).",
+      "Habitualmente, el monitoreo sanitario se hace en las colonias y no incluye a los zánganos, que se reúnen en gran número en las ACZ. Evaluar estas áreas como sitios permanentes de monitoreo de la salud de las abejas es un enfoque novedoso, todavía no explorado en la región.",
+      "En dos ecorregiones de Argentina relevaremos el paisaje y la topografía de las ACZ con imágenes satelitales y los relacionaremos con los niveles de infestación. También evaluaremos la capacidad de vuelo de los zánganos parasitados, la preferencia de las reinas por zánganos sanos o parasitados y los cambios en las señales químicas que emiten.",
+      "Esperamos que los resultados se traduzcan en recomendaciones para apicultores y criadores de reinas, y contribuyan al manejo sanitario y reproductivo de las colmenas."
+    ],
+    enlaces: [{ texto: "Ver el proyecto en el sitio del IER (en inglés)", url: "https://ier.conicet.gov.ar/effects-of-the-varroa-destructor-mite-on-apis-mellifera-drones-at-congregation-areas-under-contrasting-parasitism-and-landscapes/" }],
+    instagram: ""
+  },
+  {
+    id: "espacio-apicola-2022",
+    fecha: "2022-10-18",
+    titulo: "Zánganos Lab en la revista Espacio Apícola",
+    resumen: "La revista difundió nuestro trabajo en áreas de congregación de zánganos y nuestra participación en INNOVAR 2022, en Tecnópolis.",
+    cuerpo: [
+      "La revista Espacio Apícola publicó en su edición n.º 137 (septiembre a noviembre de 2022) el artículo «Variabilidad genética: estudios de áreas de congregación de zánganos», de Alberto Galindo-Cardona.",
+      "Además, el 18 de octubre de 2022 difundió nuestra participación en el concurso INNOVAR 2022, organizado por el Ministerio de Ciencia, Tecnología e Innovación de la Nación. Del 20 al 22 de octubre presentamos en Tecnópolis un sistema de monitoreo de la salud de las abejas basado en relevamientos epidemiológicos y genéticos en áreas de congregación de zánganos (ACZ).",
+      "Estas técnicas son una herramienta más para mejorar la producción y la selección de abejas reinas fecundadas."
+    ],
+    enlaces: [
+      { texto: "Leer la nota sobre INNOVAR 2022", url: "https://www.apicultura.com.ar/News/AREAS%20DE%20CONGREGACION%20DE%20ZANGANOS.html" },
+      { texto: "Ver la edición n.º 137 de Espacio Apícola", url: "https://www.apicultura.com.ar/apis_137.html" }
+    ],
     instagram: ""
   }
 ];

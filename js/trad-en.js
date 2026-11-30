@@ -1287,5 +1287,53 @@ TRAD.en = {
   "Los viáticos de un/a estudiante o pasante durante un mes (¡y recibe una miel de regalo!).":
     "One month of travel expenses for a student or intern (and you get a jar of honey as a gift!).",
   "Montos en pesos argentinos. Cada tres meses compartimos un boletín con los avances en esta página y en <a href=\"https://www.instagram.com/zanganoslab.ier/\" target=\"_blank\" rel=\"noopener\">Instagram</a>.":
-    "Amounts in Argentine pesos. Every three months we share a newsletter with our progress on this page and on <a href=\"https://www.instagram.com/zanganoslab.ier/\" target=\"_blank\" rel=\"noopener\">Instagram</a>."
+    "Amounts in Argentine pesos. Every three months we share a newsletter with our progress on this page and on <a href=\"https://www.instagram.com/zanganoslab.ier/\" target=\"_blank\" rel=\"noopener\">Instagram</a>.",
+  "Nota de divulgación del IER ↗":
+    "IER outreach article ↗",
+  "Nota de divulgación del IER (en inglés)":
+    "IER outreach article",
+  "Información del curso en el sitio del IER":
+    "Course information on the IER website",
+  "Leer la nota en el sitio del IER":
+    "Read the article on the IER website",
+  "Ver el proyecto en el sitio del IER (en inglés)":
+    "See the project on the IER website",
+  "Leer la nota sobre INNOVAR 2022":
+    "Read the article about INNOVAR 2022",
+  "Ver la edición n.º 137 de Espacio Apícola":
+    "See issue no. 137 of Espacio Apícola",
+  "¿Es el magnetismo la clave del apareamiento en las abejas?":
+    "Is magnetism the key to honey bee mating?",
+  "Harold Pulido-Guarín realizó un estudio piloto midiendo el campo magnético terrestre en áreas de congregación de zánganos de Yerba Buena.":
+    "Harold Pulido-Guarín carried out a pilot study measuring the Earth's magnetic field at drone congregation areas in Yerba Buena.",
+  "Harold Pulido-Guarín, entonces estudiante de último año de Biología Aplicada en la Universidad Militar Nueva Granada (Colombia), realizó una estancia en el IER para trabajar con Alberto Galindo-Cardona, Carolina Monmany-Garzia y Martín Geria.":
+    "Harold Pulido-Guarín, then a final-year Applied Biology student at the Universidad Militar Nueva Granada (Colombia), did a research stay at the IER to work with Alberto Galindo-Cardona, Carolina Monmany-Garzia and Martín Geria.",
+  "El objetivo de su estudio piloto fue describir la posible relación entre las áreas de congregación de zánganos (ACZ), que se mantienen en el mismo lugar año tras año, y el campo magnético terrestre, considerando su variación según la hora y el lugar.":
+    "The aim of his pilot study was to describe the possible relationship between drone congregation areas (DCAs), which stay in the same place year after year, and the Earth's magnetic field, taking into account how it varies with time of day and location.",
+  "Midió el campo magnético en tres ACZ y en tres sitios que no lo son, en Yerba Buena (Tucumán), con dos aplicaciones móviles (Crowdmag y Phyphox) y un magnetómetro comercial, por la mañana y por la tarde, y a dos alturas: 10 cm y 1,5 m sobre el suelo.":
+    "He measured the magnetic field at three DCAs and three non-DCA sites in Yerba Buena (Tucumán) with two mobile apps (Crowdmag and Phyphox) and a commercial magnetometer, in the morning and in the afternoon, and at two heights: 10 cm and 1.5 m above the ground.",
+  "Estos datos fueron el punto de partida de nuestra línea de magnetorrecepción, que Harold continúa hoy como parte de su beca doctoral.":
+    "These data were the starting point of our magnetoreception research line, which Harold continues today as part of his doctoral fellowship.",
+  "Nuevo proyecto: efectos de la varroa en los zánganos de las áreas de congregación":
+    "New project: effects of varroa on drones at congregation areas",
+  "Con financiamiento del FONCyT estudiamos cómo el ácaro Varroa destructor afecta a los zánganos en las ACZ y su éxito reproductivo.":
+    "With FONCyT funding, we study how the Varroa destructor mite affects drones at DCAs and their reproductive success.",
+  "Iniciamos un proyecto financiado por el Fondo para la Investigación Científica y Tecnológica (FONCyT) para estudiar la interacción entre los zánganos de Apis mellifera y el ácaro Varroa destructor en las áreas de congregación de zánganos (ACZ).":
+    "We started a project funded by the Fund for Scientific and Technological Research (FONCyT) to study the interaction between Apis mellifera drones and the Varroa destructor mite at drone congregation areas (DCAs).",
+  "Habitualmente, el monitoreo sanitario se hace en las colonias y no incluye a los zánganos, que se reúnen en gran número en las ACZ. Evaluar estas áreas como sitios permanentes de monitoreo de la salud de las abejas es un enfoque novedoso, todavía no explorado en la región.":
+    "Health monitoring is usually done in colonies and does not include drones, which gather in large numbers at DCAs. Assessing these areas as permanent sites for monitoring bee health is a novel approach that has not yet been explored in the region.",
+  "En dos ecorregiones de Argentina relevaremos el paisaje y la topografía de las ACZ con imágenes satelitales y los relacionaremos con los niveles de infestación. También evaluaremos la capacidad de vuelo de los zánganos parasitados, la preferencia de las reinas por zánganos sanos o parasitados y los cambios en las señales químicas que emiten.":
+    "In two ecoregions of Argentina we will survey the landscape and topography of DCAs using satellite images and relate them to infestation levels. We will also assess the flight capacity of parasitized drones, queens' preference for healthy or parasitized drones, and changes in the chemical signals they emit.",
+  "Esperamos que los resultados se traduzcan en recomendaciones para apicultores y criadores de reinas, y contribuyan al manejo sanitario y reproductivo de las colmenas.":
+    "We hope the results will lead to recommendations for beekeepers and queen breeders, and contribute to the health and reproductive management of colonies.",
+  "Zánganos Lab en la revista Espacio Apícola":
+    "Zánganos Lab in Espacio Apícola magazine",
+  "La revista difundió nuestro trabajo en áreas de congregación de zánganos y nuestra participación en INNOVAR 2022, en Tecnópolis.":
+    "The magazine covered our work on drone congregation areas and our participation in INNOVAR 2022 at Tecnópolis.",
+  "La revista Espacio Apícola publicó en su edición n.º 137 (septiembre a noviembre de 2022) el artículo «Variabilidad genética: estudios de áreas de congregación de zánganos», de Alberto Galindo-Cardona.":
+    "Espacio Apícola magazine published in its issue no. 137 (September to November 2022) the article «Genetic variability: studies of drone congregation areas» by Alberto Galindo-Cardona.",
+  "Además, el 18 de octubre de 2022 difundió nuestra participación en el concurso INNOVAR 2022, organizado por el Ministerio de Ciencia, Tecnología e Innovación de la Nación. Del 20 al 22 de octubre presentamos en Tecnópolis un sistema de monitoreo de la salud de las abejas basado en relevamientos epidemiológicos y genéticos en áreas de congregación de zánganos (ACZ).":
+    "On 18 October 2022 it also reported on our participation in the INNOVAR 2022 competition, organized by Argentina's Ministry of Science, Technology and Innovation. From 20 to 22 October we presented at Tecnópolis a bee health monitoring system based on epidemiological and genetic surveys at drone congregation areas (DCAs).",
+  "Estas técnicas son una herramienta más para mejorar la producción y la selección de abejas reinas fecundadas.":
+    "These techniques are another tool to improve the production and selection of mated queen bees."
 };
