@@ -1365,5 +1365,17 @@ TRAD.en = {
   "Participe de nuestra encuesta sobre el conocimiento y la percepción de los zánganos de <i>Apis mellifera</i>. Es anónima y toma menos de 10 minutos.":
     "Take our survey on knowledge and perceptions of <i>Apis mellifera</i> drones. It is anonymous and takes less than 10 minutes.",
   "Responder la encuesta":
-    "Take the survey"
+    "Take the survey",
+  "Queremos conocer qué saben, qué piensan y qué prácticas tienen distintas personas en relación con los zánganos de <i>Apis mellifera</i>, sean o no apicultores. Sus respuestas nos ayudarán a orientar futuras investigaciones, la divulgación, la conservación y el manejo apícola.":
+    "We want to learn what people know, think and do in relation to <i>Apis mellifera</i> drones, whether or not they are beekeepers. Your answers will help guide future research, outreach, conservation and beekeeping management.",
+  "<b>Para mayores de 18 años</b>":
+    "<b>For adults 18 and over</b>",
+  "No pedimos su nombre ni su correo. Las respuestas se analizan solo en forma agregada, según la Ley N.º 25.326 de Protección de los Datos Personales.":
+    "We do not ask for your name or email. Answers are analyzed only in aggregate, in accordance with Argentine Law No. 25,326 on Personal Data Protection.",
+  "Participe de nuestra encuesta sobre conocimientos, percepciones y prácticas relacionadas con los zánganos de <i>Apis mellifera</i>. Es anónima, para mayores de 18 años, y toma unos 10 minutos.":
+    "Take our survey on knowledge, perceptions and practices related to <i>Apis mellifera</i> drones. It is anonymous, for adults 18 and over, and takes about 10 minutes.",
+  "Algunos de los trabajos que realizamos para productores, cooperativas e instituciones de Argentina y Bolivia. Los informes son confidenciales: aquí mostramos solo su portada.":
+    "Some of the work we have done for producers, cooperatives and institutions in Argentina and Bolivia. The reports are confidential: here we only show their cover.",
+  "Confidencial":
+    "Confidential"
 };

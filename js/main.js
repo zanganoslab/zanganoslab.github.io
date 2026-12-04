@@ -113,55 +113,20 @@ $("#servicios-lista").innerHTML = SERVICIOS.map((s) => `
     </div>
   </article>`).join("");
 
-/* ---------- Informes técnicos ---------- */
+/* ---------- Informes técnicos (solo la portada: los informes son confidenciales) ---------- */
 const informesOrdenados = [...INFORMES].sort((a, b) => b.anio - a.anio);
-$("#informes-lista").innerHTML = informesOrdenados.map((r, k) => `
+$("#informes-lista").innerHTML = informesOrdenados.map((r) => `
   <article class="informe reveal">
-    <button class="informe-portada" data-informe="${k}" aria-label="${tr("Ver vista previa del informe")}">
-      <img src="${esc(r.paginas[0])}" alt="${tr("Portada del informe")}" loading="lazy">
-      <span>${tr("Vista previa")}</span>
-    </button>
+    <figure class="informe-portada">
+      <img src="${esc(r.portada)}" alt="${tr("Portada del informe")}" loading="lazy">
+      <span>${tr("Confidencial")}</span>
+    </figure>
     <div class="informe-info">
       <span class="informe-meta">${r.anio} · ${cursiva(r.solicitante)}</span>
       <b>${cursiva(r.titulo)}</b>
       <span class="informe-resumen">${cursiva(r.resumen)}</span>
-      <div class="informe-acciones">
-        <button class="btn btn-ghost btn-small" data-informe="${k}">${tr("Ver {n} de {t} páginas", { n: r.paginas.length, t: r.totalPaginas })}</button>
-      </div>
     </div>
   </article>`).join("");
-
-/* Visor de la vista previa (páginas ampliadas) */
-const visor = $("#visor");
-const visorImg = visor.querySelector("img");
-let paginas = [], actual = 0;
-const mostrarPagina = (i) => {
-  actual = (i + paginas.length) % paginas.length;
-  visorImg.src = paginas[actual];
-  visorImg.alt = tr("Vista previa, página {n} de {t}", { n: actual + 1, t: paginas.length });
-  visor.querySelector(".visor-contador").textContent = tr("Vista previa · página {n} de {t}", { n: actual + 1, t: paginas.length });
-};
-const cerrarVisor = () => { visor.hidden = true; document.body.style.overflow = ""; };
-$("#informes-lista").addEventListener("click", (e) => {
-  const b = e.target.closest("button[data-informe]");
-  if (!b) return;
-  paginas = informesOrdenados[Number(b.dataset.informe)].paginas;
-  visor.querySelectorAll(".visor-nav").forEach((n) => (n.hidden = paginas.length < 2));
-  mostrarPagina(0);
-  visor.hidden = false;
-  document.body.style.overflow = "hidden";
-  visor.querySelector(".visor-cerrar").focus();
-});
-visor.querySelector(".visor-cerrar").addEventListener("click", cerrarVisor);
-visor.querySelector(".visor-ant").addEventListener("click", () => mostrarPagina(actual - 1));
-visor.querySelector(".visor-sig").addEventListener("click", () => mostrarPagina(actual + 1));
-visor.addEventListener("click", (e) => { if (e.target === visor) cerrarVisor(); });
-document.addEventListener("keydown", (e) => {
-  if (visor.hidden) return;
-  if (e.key === "Escape") cerrarVisor();
-  if (e.key === "ArrowLeft") mostrarPagina(actual - 1);
-  if (e.key === "ArrowRight") mostrarPagina(actual + 1);
-});
 
 /* ---------- Equipo ---------- */
 function tarjetaPersona(p) {

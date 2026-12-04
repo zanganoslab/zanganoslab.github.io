@@ -1367,5 +1367,17 @@ TRAD.pt = {
   "Participe de nuestra encuesta sobre el conocimiento y la percepción de los zánganos de <i>Apis mellifera</i>. Es anónima y toma menos de 10 minutos.":
     "Participe da nossa pesquisa sobre o conhecimento e a percepção dos zangões de <i>Apis mellifera</i>. É anônima e leva menos de 10 minutos.",
   "Responder la encuesta":
-    "Responder à pesquisa"
+    "Responder à pesquisa",
+  "Queremos conocer qué saben, qué piensan y qué prácticas tienen distintas personas en relación con los zánganos de <i>Apis mellifera</i>, sean o no apicultores. Sus respuestas nos ayudarán a orientar futuras investigaciones, la divulgación, la conservación y el manejo apícola.":
+    "Queremos saber o que diferentes pessoas sabem, pensam e fazem em relação aos zangões de <i>Apis mellifera</i>, sejam ou não apicultoras. Suas respostas vão nos ajudar a orientar futuras pesquisas, a divulgação, a conservação e o manejo apícola.",
+  "<b>Para mayores de 18 años</b>":
+    "<b>Para maiores de 18 anos</b>",
+  "No pedimos su nombre ni su correo. Las respuestas se analizan solo en forma agregada, según la Ley N.º 25.326 de Protección de los Datos Personales.":
+    "Não pedimos seu nome nem seu e-mail. As respostas são analisadas apenas de forma agregada, conforme a Lei argentina nº 25.326 de Proteção de Dados Pessoais.",
+  "Participe de nuestra encuesta sobre conocimientos, percepciones y prácticas relacionadas con los zánganos de <i>Apis mellifera</i>. Es anónima, para mayores de 18 años, y toma unos 10 minutos.":
+    "Participe da nossa pesquisa sobre conhecimentos, percepções e práticas relacionadas aos zangões de <i>Apis mellifera</i>. É anônima, para maiores de 18 anos, e leva cerca de 10 minutos.",
+  "Algunos de los trabajos que realizamos para productores, cooperativas e instituciones de Argentina y Bolivia. Los informes son confidenciales: aquí mostramos solo su portada.":
+    "Alguns dos trabalhos que realizamos para produtores, cooperativas e instituições da Argentina e da Bolívia. Os relatórios são confidenciais: aqui mostramos apenas a capa.",
+  "Confidencial":
+    "Confidencial"
 };

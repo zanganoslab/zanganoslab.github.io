@@ -75,37 +75,31 @@ const SERVICIOS = [
 
 /* ---------- Informes técnicos ----------
    Informes de servicios realizados. Por confidencialidad con los clientes solo se
-   muestra una vista previa (pocas páginas, sin mapas ni coordenadas). Los informes
+   muestra la PORTADA de cada informe (sin mapas ni coordenadas). Los informes
    completos son confidenciales y no se ofrecen en la web.
-   paginas: imágenes de la vista previa en img/informes/<carpeta>/01.jpg, 02.jpg…
-            se declaran con vistaPrevia("carpeta", cantidad).
+   portada: imagen de la portada en img/informes/<carpeta>/01.jpg
    Se ordenan solos, el más reciente primero. */
-const vistaPrevia = (carpeta, cantidad) =>
-  Array.from({ length: cantidad }, (_, i) => `img/informes/${carpeta}/${String(i + 1).padStart(2, "0")}.jpg`);
 const INFORMES = [
   {
     anio: 2023,
     titulo: "Detección de áreas de apareamiento de abejas melíferas en Pirity, Villamontes, Bolivia",
     solicitante: "Federación Regional de Apicultores del Gran Chaco y ONG Ayuda en Acción",
     resumen: "Se identificaron dos ACZ cerca del Módulo de Crianza de Reinas de Pirity y se dictó un taller de campo sobre búsqueda de ACZ para más de 60 apicultores de distintas asociaciones de Bolivia.",
-    paginas: vistaPrevia("villamontes-2023", 3),
-    totalPaginas: 9
+    portada: "img/informes/villamontes-2023/01.jpg"
   },
   {
     anio: 2019,
     titulo: "Detección de áreas de apareamiento de abejas melíferas en Bandera Bajada, Santiago del Estero",
     solicitante: "Cooperativa Coopsol",
     resumen: "Se halló un ACZ en bosque chaqueño, con más de mil zánganos y sin infestación de Varroa: la primera ACZ encontrada por el equipo en un paisaje de bosque. Incluye recomendaciones para un plan reproductivo con genética local.",
-    paginas: vistaPrevia("bandera-bajada-2019", 3),
-    totalPaginas: 10
+    portada: "img/informes/bandera-bajada-2019/01.jpg"
   },
   {
     anio: 2019,
     titulo: "Detección de áreas de apareamiento de abejas melíferas en San Salvador, Entre Ríos",
     solicitante: "Reinas del Litoral",
     resumen: "Se identificaron una zona de apareamiento principal y una satélite, se analizó la diversidad genética y el nivel de Varroa de los zánganos, y se propuso un plan reproductivo para el parque de fecundación de la cabaña.",
-    paginas: vistaPrevia("san-salvador-2019", 2),
-    totalPaginas: 5
+    portada: "img/informes/san-salvador-2019/01.jpg"
   }
 ];
 
