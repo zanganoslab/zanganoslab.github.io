@@ -620,11 +620,35 @@ a.nota:hover h3 { text-decoration: underline; text-decoration-color: var(--amari
 .encuesta-nota { color: var(--cafe-suave); font-size: .92rem; }
 .encuesta-marco { margin-top: 20px; border: 1px solid var(--borde); border-radius: var(--radio); overflow: hidden; background: #fff; box-shadow: var(--sombra); }
 .encuesta-marco iframe { display: block; width: 100%; height: min(85vh, 1000px); min-height: 620px; border: 0; }
-.encuesta-banda { background: var(--fondo-alt); padding: clamp(36px, 5vw, 56px) 0; border-top: 4px solid var(--amarillo); }
-.encuesta-banda h2 { font-size: clamp(1.5rem, 3vw, 2.1rem); }
-.encuesta-banda p { margin: 0; color: var(--cafe-suave); }
-.encuesta-banda-grid { display: grid; grid-template-columns: 1fr auto; gap: 24px; align-items: center; }
-@media (max-width: 900px) { .encuesta-banda-grid { grid-template-columns: 1fr; } }
+.encuesta-banda { padding: 8px 0 clamp(28px, 4vw, 44px); background: transparent; }
+.encuesta-tarjeta {
+  display: grid; grid-template-columns: auto 1fr auto; gap: 22px; align-items: center;
+  padding: clamp(20px, 3vw, 28px) clamp(20px, 3.5vw, 36px); border-radius: calc(var(--radio) * 1.4);
+  background: var(--amarillo); color: var(--cafe); box-shadow: var(--sombra); position: relative; overflow: hidden;
+}
+.encuesta-tarjeta::after {
+  content: ""; position: absolute; right: -40px; top: -40px; width: 180px; height: 200px; opacity: .14; pointer-events: none;
+  background: var(--cafe); clip-path: polygon(50% 0, 100% 25%, 100% 75%, 50% 100%, 0 75%, 0 25%);
+}
+.encuesta-icono {
+  width: 64px; height: 72px; display: grid; place-items: center; font-size: 2rem; background: var(--blanco);
+  clip-path: polygon(50% 0, 100% 25%, 100% 75%, 50% 100%, 0 75%, 0 25%);
+}
+.encuesta-etiqueta { margin: 0 0 4px; font-family: var(--tech); font-size: .78rem; text-transform: uppercase; letter-spacing: .12em; }
+.encuesta-tarjeta h2 { margin: 0 0 6px; font-size: clamp(1.4rem, 2.8vw, 1.9rem); color: var(--cafe); }
+.encuesta-tarjeta p { margin: 0; color: var(--cafe); }
+.btn-encuesta { position: relative; z-index: 1; background: var(--cafe); border-color: var(--cafe); color: var(--amarillo); white-space: nowrap; }
+.btn-encuesta:hover { background: var(--blanco); border-color: var(--blanco); color: var(--cafe); }
+.hero-encuesta {
+  display: inline-flex; gap: 8px; align-items: center; margin-top: 18px; padding: 8px 14px; border-radius: 999px;
+  background: var(--blanco); border: 1px dashed var(--amarillo); color: var(--cafe); font-weight: 600; font-size: .95rem; text-decoration: none;
+}
+.hero-encuesta:hover { background: var(--amarillo); border-style: solid; }
+@media (max-width: 760px) {
+  .encuesta-tarjeta { grid-template-columns: 1fr; text-align: left; }
+  .encuesta-icono { width: 52px; height: 58px; font-size: 1.6rem; }
+  .btn-encuesta { justify-self: start; white-space: normal; }
+}
 
 /* ---------- Responsive ---------- */
 .menu a { white-space: nowrap; }

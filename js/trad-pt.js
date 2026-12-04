@@ -1379,5 +1379,13 @@ TRAD.pt = {
   "Algunos de los trabajos que realizamos para productores, cooperativas e instituciones de Argentina y Bolivia. Los informes son confidenciales: aquí mostramos solo su portada.":
     "Alguns dos trabalhos que realizamos para produtores, cooperativas e instituições da Argentina e da Bolívia. Os relatórios são confidenciais: aqui mostramos apenas a capa.",
   "Confidencial":
-    "Confidencial"
+    "Confidencial",
+  "Encuesta abierta":
+    "Pesquisa aberta",
+  "Queremos conocer su opinión, sea o no apicultor. Es anónima, para mayores de 18 años, y toma unos 10 minutos.":
+    "Queremos saber sua opinião, seja você apicultor ou não. É anônima, para maiores de 18 anos, e leva cerca de 10 minutos.",
+  "Responder la encuesta →":
+    "Responder à pesquisa →",
+  "<span aria-hidden=\"true\">📋</span> ¿Tiene 10 minutos? Responda nuestra encuesta sobre zánganos →":
+    "<span aria-hidden=\"true\">📋</span> Tem 10 minutos? Responda à nossa pesquisa sobre zangões →"
 };

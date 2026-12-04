@@ -1377,5 +1377,13 @@ TRAD.en = {
   "Algunos de los trabajos que realizamos para productores, cooperativas e instituciones de Argentina y Bolivia. Los informes son confidenciales: aquí mostramos solo su portada.":
     "Some of the work we have done for producers, cooperatives and institutions in Argentina and Bolivia. The reports are confidential: here we only show their cover.",
   "Confidencial":
-    "Confidential"
+    "Confidential",
+  "Encuesta abierta":
+    "Survey now open",
+  "Queremos conocer su opinión, sea o no apicultor. Es anónima, para mayores de 18 años, y toma unos 10 minutos.":
+    "We want to hear from you, whether or not you keep bees. It is anonymous, for adults 18 and over, and takes about 10 minutes.",
+  "Responder la encuesta →":
+    "Take the survey →",
+  "<span aria-hidden=\"true\">📋</span> ¿Tiene 10 minutos? Responda nuestra encuesta sobre zánganos →":
+    "<span aria-hidden=\"true\">📋</span> Got 10 minutes? Take our survey about drones →"
 };
