@@ -628,6 +628,19 @@ a.nota:hover h3 { text-decoration: underline; text-decoration-color: var(--amari
   .apoyo-logo img { width: 220px; }
 }
 
+/* ---------- Encuesta (encuesta.html y portada) ---------- */
+.encuesta h1 { font-size: clamp(2rem, 4.4vw, 3rem); }
+.encuesta-datos { list-style: none; padding: 0; margin: 0 0 1rem; display: flex; flex-wrap: wrap; gap: 10px; }
+.encuesta-datos li { background: var(--fondo-alt); border-left: 4px solid var(--amarillo); border-radius: 10px; padding: 8px 14px; }
+.encuesta-nota { color: var(--cafe-suave); font-size: .92rem; }
+.encuesta-marco { margin-top: 20px; border: 1px solid var(--borde); border-radius: var(--radio); overflow: hidden; background: #fff; box-shadow: var(--sombra); }
+.encuesta-marco iframe { display: block; width: 100%; height: min(85vh, 1000px); min-height: 620px; border: 0; }
+.encuesta-banda { background: var(--fondo-alt); padding: clamp(36px, 5vw, 56px) 0; border-top: 4px solid var(--amarillo); }
+.encuesta-banda h2 { font-size: clamp(1.5rem, 3vw, 2.1rem); }
+.encuesta-banda p { margin: 0; color: var(--cafe-suave); }
+.encuesta-banda-grid { display: grid; grid-template-columns: 1fr auto; gap: 24px; align-items: center; }
+@media (max-width: 900px) { .encuesta-banda-grid { grid-template-columns: 1fr; } }
+
 /* ---------- Responsive ---------- */
 .menu a { white-space: nowrap; }
 /* Menú desplegable: se activa antes que el resto del diseño móvil porque el menú tiene 9 enlaces y el selector de idioma */

@@ -1335,5 +1335,35 @@ TRAD.en = {
   "Además, el 18 de octubre de 2022 difundió nuestra participación en el concurso INNOVAR 2022, organizado por el Ministerio de Ciencia, Tecnología e Innovación de la Nación. Del 20 al 22 de octubre presentamos en Tecnópolis un sistema de monitoreo de la salud de las abejas basado en relevamientos epidemiológicos y genéticos en áreas de congregación de zánganos (ACZ).":
     "On 18 October 2022 it also reported on our participation in the INNOVAR 2022 competition, organized by Argentina's Ministry of Science, Technology and Innovation. From 20 to 22 October we presented at Tecnópolis a bee health monitoring system based on epidemiological and genetic surveys at drone congregation areas (DCAs).",
   "Estas técnicas son una herramienta más para mejorar la producción y la selección de abejas reinas fecundadas.":
-    "These techniques are another tool to improve the production and selection of mated queen bees."
+    "These techniques are another tool to improve the production and selection of mated queen bees.",
+  "Encuesta: ¿qué sabe sobre los zánganos? | Zánganos Lab":
+    "Survey: what do you know about drones? | Zánganos Lab",
+  "Participe de la encuesta de Zánganos Lab (IER-CONICET) sobre el conocimiento, la percepción y la valoración de los zánganos de Apis mellifera. Es anónima y toma menos de 10 minutos.":
+    "Take the Zánganos Lab (IER-CONICET) survey on knowledge, perceptions and attitudes toward Apis mellifera drones. It is anonymous and takes less than 10 minutes.",
+  "Una encuesta anónima de menos de 10 minutos sobre los zánganos de Apis mellifera.":
+    "An anonymous survey of less than 10 minutes about Apis mellifera drones.",
+  "Encuesta":
+    "Survey",
+  "¿Qué sabe sobre los zánganos?":
+    "What do you know about drones?",
+  "Queremos conocer qué saben y qué opinan sobre los zánganos de <i>Apis mellifera</i> distintos sectores de la sociedad: apicultores, estudiantes, docentes y público en general. Sus respuestas nos ayudarán a orientar futuras investigaciones, la divulgación y el manejo apícola.":
+    "We want to learn what different groups (beekeepers, students, teachers and the general public) know and think about <i>Apis mellifera</i> drones. Your answers will help guide future research, outreach and beekeeping management.",
+  "<b>Menos de 10 minutos</b>":
+    "<b>Less than 10 minutes</b>",
+  "<b>Anónima y voluntaria</b>":
+    "<b>Anonymous and voluntary</b>",
+  "<b>En español y en inglés</b>":
+    "<b>In Spanish and English</b>",
+  "Los datos se tratan de forma confidencial y se usan solo para esta investigación, según la Ley N.º 25.326 de Protección de los Datos Personales.":
+    "Data are treated confidentially and used only for this research, in accordance with Argentine Law No. 25,326 on Personal Data Protection.",
+  "Responder la encuesta en una pestaña nueva ↗":
+    "Take the survey in a new tab ↗",
+  "Encuesta de Zánganos Lab sobre los zánganos de Apis mellifera":
+    "Zánganos Lab survey on Apis mellifera drones",
+  "Si el formulario no se ve bien en su dispositivo, use el botón de arriba para abrirlo aparte.":
+    "If the form does not display well on your device, use the button above to open it separately.",
+  "Participe de nuestra encuesta sobre el conocimiento y la percepción de los zánganos de <i>Apis mellifera</i>. Es anónima y toma menos de 10 minutos.":
+    "Take our survey on knowledge and perceptions of <i>Apis mellifera</i> drones. It is anonymous and takes less than 10 minutes.",
+  "Responder la encuesta":
+    "Take the survey"
 };

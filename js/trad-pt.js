@@ -1337,5 +1337,35 @@ TRAD.pt = {
   "Además, el 18 de octubre de 2022 difundió nuestra participación en el concurso INNOVAR 2022, organizado por el Ministerio de Ciencia, Tecnología e Innovación de la Nación. Del 20 al 22 de octubre presentamos en Tecnópolis un sistema de monitoreo de la salud de las abejas basado en relevamientos epidemiológicos y genéticos en áreas de congregación de zánganos (ACZ).":
     "Além disso, em 18 de outubro de 2022 divulgou nossa participação no concurso INNOVAR 2022, organizado pelo Ministério de Ciência, Tecnologia e Inovação da Argentina. De 20 a 22 de outubro apresentamos em Tecnópolis um sistema de monitoramento da saúde das abelhas baseado em levantamentos epidemiológicos e genéticos em áreas de congregação de zangões (ACZ).",
   "Estas técnicas son una herramienta más para mejorar la producción y la selección de abejas reinas fecundadas.":
-    "Essas técnicas são mais uma ferramenta para melhorar a produção e a seleção de abelhas rainhas fecundadas."
+    "Essas técnicas são mais uma ferramenta para melhorar a produção e a seleção de abelhas rainhas fecundadas.",
+  "Encuesta: ¿qué sabe sobre los zánganos? | Zánganos Lab":
+    "Pesquisa: o que você sabe sobre os zangões? | Zánganos Lab",
+  "Participe de la encuesta de Zánganos Lab (IER-CONICET) sobre el conocimiento, la percepción y la valoración de los zánganos de Apis mellifera. Es anónima y toma menos de 10 minutos.":
+    "Participe da pesquisa do Zánganos Lab (IER-CONICET) sobre o conhecimento, a percepção e a valorização dos zangões de Apis mellifera. É anônima e leva menos de 10 minutos.",
+  "Una encuesta anónima de menos de 10 minutos sobre los zánganos de Apis mellifera.":
+    "Uma pesquisa anônima de menos de 10 minutos sobre os zangões de Apis mellifera.",
+  "Encuesta":
+    "Pesquisa",
+  "¿Qué sabe sobre los zánganos?":
+    "O que você sabe sobre os zangões?",
+  "Queremos conocer qué saben y qué opinan sobre los zánganos de <i>Apis mellifera</i> distintos sectores de la sociedad: apicultores, estudiantes, docentes y público en general. Sus respuestas nos ayudarán a orientar futuras investigaciones, la divulgación y el manejo apícola.":
+    "Queremos saber o que diferentes setores da sociedade (apicultores, estudantes, professores e público em geral) sabem e pensam sobre os zangões de <i>Apis mellifera</i>. Suas respostas vão nos ajudar a orientar futuras pesquisas, a divulgação e o manejo apícola.",
+  "<b>Menos de 10 minutos</b>":
+    "<b>Menos de 10 minutos</b>",
+  "<b>Anónima y voluntaria</b>":
+    "<b>Anônima e voluntária</b>",
+  "<b>En español y en inglés</b>":
+    "<b>Em espanhol e inglês</b>",
+  "Los datos se tratan de forma confidencial y se usan solo para esta investigación, según la Ley N.º 25.326 de Protección de los Datos Personales.":
+    "Os dados são tratados de forma confidencial e usados apenas para esta pesquisa, conforme a Lei argentina nº 25.326 de Proteção de Dados Pessoais.",
+  "Responder la encuesta en una pestaña nueva ↗":
+    "Responder à pesquisa em uma nova aba ↗",
+  "Encuesta de Zánganos Lab sobre los zánganos de Apis mellifera":
+    "Pesquisa do Zánganos Lab sobre os zangões de Apis mellifera",
+  "Si el formulario no se ve bien en su dispositivo, use el botón de arriba para abrirlo aparte.":
+    "Se o formulário não aparecer bem no seu dispositivo, use o botão acima para abri-lo à parte.",
+  "Participe de nuestra encuesta sobre el conocimiento y la percepción de los zánganos de <i>Apis mellifera</i>. Es anónima y toma menos de 10 minutos.":
+    "Participe da nossa pesquisa sobre o conhecimento e a percepção dos zangões de <i>Apis mellifera</i>. É anônima e leva menos de 10 minutos.",
+  "Responder la encuesta":
+    "Responder à pesquisa"
 };
